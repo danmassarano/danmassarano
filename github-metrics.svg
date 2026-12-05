@@ -37,12 +37,12 @@
                                     <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
@@ -71,14 +71,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="230.2451643811007" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="230.2451643811007" y="0" width="167.5877597460926" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="397.8329241271933" y="0" width="23.673513384034973" height="8" fill="#701516"/>
-                    <rect mask="url(#languages-bar)" x="421.5064375112282" y="0" width="17.751003054075092" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="439.25744056530334" y="0" width="15.943948739445474" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="455.2013893047488" y="0" width="2.9419725732079764" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="458.14336187795675" y="0" width="1.619737708844841" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="459.7630995868016" y="0" width="0.23690041319839508" height="8" fill="#3B2F63"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="226.0780393724863" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="226.0780393724863" y="0" width="164.5546487287438" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="390.6326881012301" y="0" width="25.755109720817558" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="416.3877978220477" y="0" width="23.245054919208787" height="8" fill="#701516"/>
+                    <rect mask="url(#languages-bar)" x="439.63285274125644" y="0" width="15.655384904861585" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="455.28823764611803" y="0" width="2.888726862196298" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="458.1769645083143" y="0" width="1.5904226544676248" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="459.767387162782" y="0" width="0.23261283721805395" height="8" fill="#3B2F63"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -95,15 +95,15 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#701516" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Ruby
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Shell
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#701516" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Ruby
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
